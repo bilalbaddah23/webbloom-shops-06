@@ -1,0 +1,234 @@
+{
+  "name": "Mima's Festive Bites",
+  "name_ar": "ميماز فستيف بايتس",
+  "sells": "Handmade marzipan, maamoul, date sweets and gift boxes",
+  "sells_ar": "مرزبان ومعمول وحلويات تمر وعلب هدايا صنع يدوي",
+  "look": "soft",
+  "colors": {
+    "main": "#23233c",
+    "background": "#fdfaf6"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Luxury handmade healthy sweets",
+  "tagline_ar": "حلويات صحية فاخرة صنع يدوي",
+  "about": "Mima's makes marzipan, maamoul and date sweets by hand with natural ingredients, as gifts and favours for weddings, newborns and holidays. Orders are taken on WhatsApp.",
+  "about_ar": "ميماز تحضّر المرزبان والمعمول وحلويات التمر يدوياً بمكوّنات طبيعية، كهدايا وتوزيعات للأعراس والمواليد والأعياد. الطلب عبر واتساب.",
+  "city": "Lebanon",
+  "city_ar": "لبنان",
+  "instagram": "mimas.festivebites",
+  "whatsapp": "9613857093",
+  "phone": "+961 3 857 093",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "maamoul-assortment",
+      "name": "Maamoul assortment",
+      "name_ar": "تشكيلة معمول",
+      "type": "Maamoul",
+      "type_ar": "معمول",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "Maamoul in several shapes, dusted with sugar.",
+      "text_ar": "معمول بأشكال متنوعة مع رشّة سكر.",
+      "photos": [
+        "photos/maamoul-assortment-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DHT69w3s6a4/",
+      "posted": "2025-03-17"
+    },
+    {
+      "id": "marzipan-roses",
+      "name": "Marzipan roses box",
+      "name_ar": "علبة ورود المرزبان",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "Pink and cream marzipan roses in a black box.",
+      "text_ar": "ورود مرزبان زهرية وكريمية بعلبة سوداء.",
+      "photos": [
+        "photos/marzipan-roses-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DV1vwWDjFvX/",
+      "posted": "2026-03-13"
+    },
+    {
+      "id": "pistachio-marzipan",
+      "name": "Pistachio marzipan",
+      "name_ar": "مرزبان بالفستق",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 24,
+      "price_is_demo": true,
+      "text": "Small marzipan bites with pistachio and a butterfly.",
+      "text_ar": "قطع مرزبان صغيرة بالفستق مع فراشة.",
+      "photos": [
+        "photos/pistachio-marzipan-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DKZkMTSs2_v/",
+      "posted": "2025-06-02"
+    },
+    {
+      "id": "pistadate-bites",
+      "name": "Pistadate bites",
+      "name_ar": "قطع التمر بالفستق",
+      "type": "Date sweets",
+      "type_ar": "حلويات التمر",
+      "price": 20,
+      "price_is_demo": true,
+      "text": "Dates, nuts and coconut with no added sugar.",
+      "text_ar": "تمر ومكسرات وجوز هند بلا سكر مضاف.",
+      "photos": [
+        "photos/pistadate-bites-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DYpi5XsM-SF/",
+      "posted": "2026-05-22"
+    },
+    {
+      "id": "heart-maamoul-box",
+      "name": "Heart maamoul box",
+      "name_ar": "علبة معمول على شكل قلب",
+      "type": "Maamoul",
+      "type_ar": "معمول",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A heart shaped maamoul with sugar flowers.",
+      "text_ar": "معمول على شكل قلب مع زهور سكرية.",
+      "photos": [
+        "photos/heart-maamoul-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DG_nhzfMSjP/",
+      "posted": "2025-03-09"
+    },
+    {
+      "id": "dress-marzipan-favours",
+      "name": "Dress marzipan favours",
+      "name_ar": "توزيعات مرزبان على شكل فستان",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Little pink dresses for newborns and baby showers.",
+      "text_ar": "فساتين زهرية صغيرة للمواليد وحفلات الاستقبال.",
+      "photos": [
+        "photos/dress-marzipan-favours-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/reel/Ddy4ILcsivx/",
+      "posted": "2026-09-27"
+    },
+    {
+      "id": "marzipan-hearts",
+      "name": "Marzipan hearts",
+      "name_ar": "قلوب المرزبان",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "Hearts with crowns and bows for weddings.",
+      "text_ar": "قلوب مع تيجان وفيونكات للأعراس.",
+      "photos": [
+        "photos/marzipan-hearts-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DbjQxyXMsBg/",
+      "posted": "2026-08-02"
+    },
+    {
+      "id": "hazelnut-barquettes",
+      "name": "Hazelnut barquettes",
+      "name_ar": "تارت البندق الصغيرة",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Small hazelnut tarts with an orange flower.",
+      "text_ar": "تارت صغيرة بالبندق مع زهرة برتقالية.",
+      "photos": [
+        "photos/hazelnut-barquettes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/reel/DJ1sl4cM07n/",
+      "posted": "2025-05-19"
+    },
+    {
+      "id": "christmas-marzipan-box",
+      "name": "Christmas marzipan box",
+      "name_ar": "علبة مرزبان الميلاد",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Marzipan with holly, in a gift box.",
+      "text_ar": "مرزبان مزيّن بأوراق العيد بعلبة هدية.",
+      "photos": [
+        "photos/christmas-marzipan-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DgcsZZ7Csms/",
+      "posted": "2026-12-02"
+    },
+    {
+      "id": "ramadan-crescent-cake",
+      "name": "Ramadan crescent cake",
+      "name_ar": "قالب هلال رمضان",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A marzipan crescent with gold stars.",
+      "text_ar": "هلال من المرزبان مع نجوم ذهبية.",
+      "photos": [
+        "photos/ramadan-crescent-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DGoJCvaMR0r/",
+      "posted": "2025-02-28"
+    },
+    {
+      "id": "easter-bunnies",
+      "name": "Easter bunnies",
+      "name_ar": "أرانب الفصح",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Marzipan bunnies with carrots and eggs.",
+      "text_ar": "أرانب مرزبان مع جزر وبيض.",
+      "photos": [
+        "photos/easter-bunnies-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DHrAvojM5Sm/",
+      "posted": "2025-03-26"
+    },
+    {
+      "id": "marzipan-lambs",
+      "name": "Marzipan lambs",
+      "name_ar": "خراف المرزبان",
+      "type": "Marzipan",
+      "type_ar": "مرزبان",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Little lambs made of marzipan for Eid al-Adha.",
+      "text_ar": "خراف صغيرة من المرزبان لعيد الأضحى.",
+      "photos": [
+        "photos/marzipan-lambs-1.jpg"
+      ],
+      "post": "https://www.instagram.com/mimas.festivebites/p/DKEZSiPsGEg/",
+      "posted": "2025-05-25"
+    }
+  ],
+  "research": {
+    "followers": 12744,
+    "last_post": "2026-12-13",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links only to WhatsApp; a search for the name and mimasfestivebites.com showed no website.",
+    "domain_idea": "mimasfestivebites.com",
+    "personal_line": "Your marzipan roses and the little baby dresses are lovely work.",
+    "missing": [
+      "city or area (only Lebanon is given)",
+      "address",
+      "opening hours",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "all prices are demo: none published"
+    ]
+  }
+}
