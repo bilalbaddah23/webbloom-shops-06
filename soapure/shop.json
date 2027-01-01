@@ -1,0 +1,240 @@
+{
+  "name": "Soapure",
+  "name_ar": "سوبيور",
+  "sells": "Natural handmade soaps, body care and gift boxes",
+  "sells_ar": "صابون طبيعي صنع يدوي ومنتجات للعناية بالجسم وعلب هدايا",
+  "look": "clean",
+  "colors": {
+    "main": "#47603f",
+    "background": "#faf8f2"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Natural skin care, made with love",
+  "tagline_ar": "عناية طبيعية بالبشرة مصنوعة بحب",
+  "about": "Soapure makes natural cold process soaps and skin care by hand in Zahle, with gift boxes and soap favours, and delivers all over Lebanon.",
+  "about_ar": "سوبيور تصنع الصابون الطبيعي على البارد ومنتجات العناية بالبشرة يدوياً في زحلة، مع علب هدايا وتوزيعات صابون، والتوصيل لكل لبنان.",
+  "city": "Zahle",
+  "city_ar": "زحلة",
+  "instagram": "soapure.lb",
+  "whatsapp": "96171652908",
+  "phone": "+961 71 652 908",
+  "delivery": "Delivery to all of Lebanon",
+  "delivery_ar": "توصيل إلى كل لبنان",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "rosewater-face-soap",
+      "name": "Rosewater face soap",
+      "name_ar": "صابونة ماء الورد للوجه",
+      "type": "Soaps",
+      "type_ar": "صابون",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "A handmade face soap with rose petals.",
+      "text_ar": "صابونة وجه صنع يدوي مع بتلات الورد.",
+      "photos": [
+        "photos/rosewater-face-soap-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/DGG3bfmsVUe/",
+      "posted": "2025-02-15"
+    },
+    {
+      "id": "body-butter",
+      "name": "Body butter",
+      "name_ar": "زبدة الجسم",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A soft whipped butter that moisturises the skin.",
+      "text_ar": "زبدة مخفوقة ناعمة ترطّب البشرة.",
+      "photos": [
+        "photos/body-butter-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/DGG3bfmsVUe/",
+      "posted": "2025-02-15"
+    },
+    {
+      "id": "foaming-sugar-scrub",
+      "name": "Foaming sugar scrub",
+      "name_ar": "مقشّر السكر الرغوي",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A sugar scrub that cleans and softens.",
+      "text_ar": "مقشّر بالسكر ينظّف وينعّم البشرة.",
+      "photos": [
+        "photos/foaming-sugar-scrub-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/DGG3bfmsVUe/",
+      "posted": "2025-02-15"
+    },
+    {
+      "id": "perfumed-body-mist",
+      "name": "Perfumed body mist",
+      "name_ar": "معطّر الجسم",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 10,
+      "price_is_demo": true,
+      "sizes": [
+        "150 ml"
+      ],
+      "text": "A scented mist in a 150 ml bottle.",
+      "text_ar": "رذاذ معطّر بعبوة ١٥٠ مل.",
+      "photos": [
+        "photos/perfumed-body-mist-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/DGG3bfmsVUe/",
+      "posted": "2025-02-15"
+    },
+    {
+      "id": "self-care-gift-box",
+      "name": "Self-care gift box",
+      "name_ar": "علبة العناية الهدية",
+      "type": "Gift boxes and kits",
+      "type_ar": "علب هدايا ومجموعات",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A box of skin care with a name in soap letters.",
+      "text_ar": "علبة منتجات عناية مع اسم بأحرف من الصابون.",
+      "photos": [
+        "photos/self-care-gift-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/DfyxZVbMhNA/",
+      "posted": "2026-11-16"
+    },
+    {
+      "id": "bath-salt",
+      "name": "Natural bath salt",
+      "name_ar": "ملح الاستحمام الطبيعي",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "Pink bath salt in a glass tube.",
+      "text_ar": "ملح استحمام زهري بأنبوب زجاجي.",
+      "photos": [
+        "photos/bath-salt-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/Dg5QiFcCCE_/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "lotion-bar",
+      "name": "Lotion bar",
+      "name_ar": "لوشن صلب",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 9,
+      "price_is_demo": true,
+      "text": "A solid lotion in a tin with shea butter.",
+      "text_ar": "لوشن صلب بعلبة معدنية مع زبدة الشيا.",
+      "photos": [
+        "photos/lotion-bar-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/Dg5QiFcCCE_/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "olive-soap-favour",
+      "name": "Olive soap favour",
+      "name_ar": "توزيعة صابون الزيتون",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "A soap with dried orange and a printed tag.",
+      "text_ar": "صابونة مع شريحة برتقال مجففة وبطاقة مطبوعة.",
+      "photos": [
+        "photos/olive-soap-favour-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/reel/DeH6Q4OMCpA/",
+      "posted": "2026-10-05"
+    },
+    {
+      "id": "kids-soap-making-kit",
+      "name": "Kids soap making kit",
+      "name_ar": "مجموعة صنع الصابون للأولاد",
+      "type": "Gift boxes and kits",
+      "type_ar": "علب هدايا ومجموعات",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Moulds, soap base, colours and scent for children.",
+      "text_ar": "قوالب وقاعدة صابون وألوان وعطر للأولاد.",
+      "photos": [
+        "photos/kids-soap-making-kit-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/Dd5jGckMOia/",
+      "posted": "2026-09-30"
+    },
+    {
+      "id": "keepsake-soap",
+      "name": "Keepsake soap",
+      "name_ar": "صابونة تذكارية",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "A soap with blue flowers, a ribbon and a name card.",
+      "text_ar": "صابونة مع زهور زرقاء وشريطة وبطاقة بالاسم.",
+      "photos": [
+        "photos/keepsake-soap-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/Det8M2UIDMu/",
+      "posted": "2026-10-20"
+    },
+    {
+      "id": "lip-balm-lash-serum",
+      "name": "Lip balm and lash serum",
+      "name_ar": "مرطّب شفاه وسيروم رموش",
+      "type": "Body care",
+      "type_ar": "عناية بالجسم",
+      "price": 10,
+      "price_is_demo": true,
+      "text": "A pink lip balm and a lash and brow serum.",
+      "text_ar": "مرطّب شفاه زهري وسيروم للرموش والحواجب.",
+      "photos": [
+        "photos/lip-balm-lash-serum-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/p/Dg5QiFcCCE_/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "christmas-soap",
+      "name": "Christmas soap",
+      "name_ar": "صابونة الميلاد",
+      "type": "Soaps",
+      "type_ar": "صابون",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Soaps stamped with Santa or a Christmas tree.",
+      "text_ar": "صابون مطبوع عليه بابا نويل أو شجرة الميلاد.",
+      "photos": [
+        "photos/christmas-soap-1.jpg"
+      ],
+      "post": "https://www.instagram.com/soapure.lb/reel/Df2hoFzPlnr/",
+      "posted": "2026-11-17"
+    }
+  ],
+  "research": {
+    "followers": 14134,
+    "last_post": "2026-12-16",
+    "checked_on": "2027-01-01",
+    "no_website_check": "No bio link; a search for the name and soapure.lb.com showed no website.",
+    "domain_idea": "soapure.com",
+    "personal_line": "Your rosewater soap and the gift boxes with names in soap letters are lovely.",
+    "missing": [
+      "street address",
+      "opening hours",
+      "delivery fee",
+      "payment",
+      "exchange policy",
+      "second phone is 79 459 652",
+      "all prices are demo: none published",
+      "a past offer gave free delivery on boxes up to $60"
+    ]
+  }
+}
