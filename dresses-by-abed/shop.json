@@ -1,0 +1,238 @@
+{
+  "name": "Dresses by Abed",
+  "name_ar": "فساتين عبد",
+  "sells": "Wedding, engagement and evening dresses for rent",
+  "sells_ar": "فساتين أعراس وخطوبة وسهرة للإيجار",
+  "look": "clean",
+  "colors": {
+    "main": "#241c22",
+    "background": "#fbf8f8"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Your dress for the big day",
+  "tagline_ar": "فستانك لأجمل يوم",
+  "about": "A dress and makeup house in Halba renting wedding, engagement and evening dresses and girls’ gowns, with delivery all over Lebanon.",
+  "about_ar": "دار فساتين ومكياج في حلبا لتأجير فساتين الأعراس والخطوبة والسهرة وفساتين البنات، مع التوصيل إلى كل لبنان.",
+  "city": "Halba",
+  "city_ar": "حلبا",
+  "instagram": "dresses_by_abed",
+  "whatsapp": "96179142623",
+  "phone": "+961 79 142 623",
+  "address": "Halba, below the Ali Baba slope",
+  "address_ar": "حلبا، تحت نزلة علي بابا",
+  "delivery": "Delivery to all of Lebanon",
+  "delivery_ar": "توصيل إلى كل لبنان",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "black-lace-velvet-dress",
+      "name": "Black lace and velvet dress",
+      "name_ar": "فستان مخمل ودانتيل أسود",
+      "type": "Evening dresses",
+      "type_ar": "فساتين سهرة",
+      "price": 60,
+      "price_is_demo": true,
+      "text": "For rent. Lace sleeves and a high neck over black velvet.",
+      "text_ar": "للإيجار. أكمام دانتيل وقبة عالية مع مخمل أسود.",
+      "photos": [
+        "photos/black-lace-velvet-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DhnI7W_gNf_/",
+      "posted": "2026-12-31"
+    },
+    {
+      "id": "yellow-flower-dress",
+      "name": "Yellow flower dress",
+      "name_ar": "فستان أصفر مطرز بالورود",
+      "type": "Evening dresses",
+      "type_ar": "فساتين سهرة",
+      "price": 60,
+      "price_is_demo": true,
+      "text": "For rent. A pleated skirt, a flower top and a soft cape.",
+      "text_ar": "للإيجار. تنورة بكسرات وقطعة علوية مطرزة بالورود مع كاب ناعم.",
+      "photos": [
+        "photos/yellow-flower-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DhiRnajALwL/",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "beige-beaded-dress",
+      "name": "Beige beaded dress",
+      "name_ar": "فستان بيج مشكوك",
+      "type": "Engagement dresses",
+      "type_ar": "فساتين خطوبة",
+      "price": 100,
+      "price_is_demo": true,
+      "text": "For rent. A long-sleeve beaded dress with a high neck.",
+      "text_ar": "للإيجار. فستان مشكوك بأكمام طويلة وقبة عالية.",
+      "photos": [
+        "photos/beige-beaded-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DhdUek_gHvF/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "ball-wedding-dress",
+      "name": "Ball gown wedding dress",
+      "name_ar": "فستان عرس منفوش",
+      "type": "Wedding dresses",
+      "type_ar": "فساتين أعراس",
+      "price": 250,
+      "price_is_demo": true,
+      "text": "For rent. A wide white skirt with lace sleeves.",
+      "text_ar": "للإيجار. تنورة بيضاء واسعة مع أكمام دانتيل.",
+      "photos": [
+        "photos/ball-wedding-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DhQAA0PgA4C/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "lace-train-wedding-dress",
+      "name": "Lace wedding dress with train",
+      "name_ar": "فستان عرس دانتيل بذيل",
+      "type": "Wedding dresses",
+      "type_ar": "فساتين أعراس",
+      "price": 220,
+      "price_is_demo": true,
+      "text": "For rent. A fitted lace dress with a very long veil.",
+      "text_ar": "للإيجار. فستان دانتيل مرسوم مع طرحة طويلة جدًا.",
+      "photos": [
+        "photos/lace-train-wedding-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DfXAwClDR7h/",
+      "posted": "2026-11-05"
+    },
+    {
+      "id": "girls-tulle-dress",
+      "name": "Girls’ white tulle dress",
+      "name_ar": "فستان تول أبيض للبنات",
+      "type": "Girls’ dresses",
+      "type_ar": "فساتين بنات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "For rent. A beaded top and a long tulle skirt.",
+      "text_ar": "للإيجار. قطعة علوية مشكوكة وتنورة تول طويلة.",
+      "photos": [
+        "photos/girls-tulle-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DeMrFe0AMpZ/",
+      "posted": "2026-10-07"
+    },
+    {
+      "id": "girls-train-dress",
+      "name": "Girls’ dress with train",
+      "name_ar": "فستان بنات بذيل",
+      "type": "Girls’ dresses",
+      "type_ar": "فساتين بنات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "For rent. A short ruffled dress with a long sheer train.",
+      "text_ar": "للإيجار. فستان قصير مكشكش مع ذيل شفاف طويل.",
+      "photos": [
+        "photos/girls-train-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DeBwUpegBDG/",
+      "posted": "2026-10-03"
+    },
+    {
+      "id": "black-satin-dress",
+      "name": "Black satin dress",
+      "name_ar": "فستان ساتان أسود",
+      "type": "Evening dresses",
+      "type_ar": "فساتين سهرة",
+      "price": 50,
+      "price_is_demo": true,
+      "text": "For rent. A strapless satin dress with a side slit.",
+      "text_ar": "للإيجار. فستان ساتان بلا كتاف مع فتحة جانبية.",
+      "photos": [
+        "photos/black-satin-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DdMBNDFhRyb/",
+      "posted": "2026-09-12"
+    },
+    {
+      "id": "silver-beaded-gown",
+      "name": "Silver beaded gown",
+      "name_ar": "فستان فضي مشكوك",
+      "type": "Engagement dresses",
+      "type_ar": "فساتين خطوبة",
+      "price": 90,
+      "price_is_demo": true,
+      "text": "For rent. Long sleeves and beading from neck to hem.",
+      "text_ar": "للإيجار. أكمام طويلة وشك من القبة حتى آخر الفستان.",
+      "photos": [
+        "photos/silver-beaded-gown-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DdoAlVZgB0r/",
+      "posted": "2026-09-23"
+    },
+    {
+      "id": "white-engagement-gown",
+      "name": "White engagement gown",
+      "name_ar": "فستان خطوبة أبيض",
+      "type": "Engagement dresses",
+      "type_ar": "فساتين خطوبة",
+      "price": 120,
+      "price_is_demo": true,
+      "text": "For rent. A covered white gown with a full skirt.",
+      "text_ar": "للإيجار. فستان أبيض محتشم بتنورة واسعة.",
+      "photos": [
+        "photos/white-engagement-gown-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/Dd5_EtQgP1Y/",
+      "posted": "2026-09-30"
+    },
+    {
+      "id": "long-train-wedding-gown",
+      "name": "Long train wedding gown",
+      "name_ar": "فستان عرس بذيل طويل",
+      "type": "Wedding dresses",
+      "type_ar": "فساتين أعراس",
+      "price": 220,
+      "price_is_demo": true,
+      "text": "For rent. A soft white gown with a long train.",
+      "text_ar": "للإيجار. فستان أبيض ناعم بذيل طويل.",
+      "photos": [
+        "photos/long-train-wedding-gown-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DdRdZ6SAOJg/",
+      "posted": "2026-09-14"
+    },
+    {
+      "id": "veiled-wedding-gown",
+      "name": "Wedding gown with veil",
+      "name_ar": "فستان عرس مع طرحة",
+      "type": "Wedding dresses",
+      "type_ar": "فساتين أعراس",
+      "price": 200,
+      "price_is_demo": true,
+      "text": "For rent. Lace cuffs under a wide sheer veil.",
+      "text_ar": "للإيجار. أطراف أكمام دانتيل تحت طرحة شفافة واسعة.",
+      "photos": [
+        "photos/veiled-wedding-gown-1.jpg"
+      ],
+      "post": "https://www.instagram.com/dresses_by_abed/p/DdjHRHmgLXq/",
+      "posted": "2026-09-21"
+    }
+  ],
+  "research": {
+    "followers": 17509,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links only to WhatsApp; a web search found no website.",
+    "domain_idea": "dressesbyabed.com",
+    "personal_line": "Your white ball gown in front of the stone arch looks beautiful.",
+    "missing": [
+      "opening hours",
+      "map link",
+      "delivery fee",
+      "payment",
+      "exchange policy",
+      "sizes",
+      "all rent prices are demo: none published"
+    ]
+  }
+}
