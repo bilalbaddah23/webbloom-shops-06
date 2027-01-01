@@ -4,4 +4,5 @@ Preview data only. Demo prices are estimates. Published prices come from the sho
 
 | Folder | Shop | Instagram | WhatsApp | Products | Real prices | Demo prices | Missing |
 |---|---|---|---|---:|---:|---:|---|
+| [drop-by-ghassan-naffaa](./drop-by-ghassan-naffaa/shop.json) | DROP by Ghassan Naffaa | [@drop.byghassannaffaa](https://www.instagram.com/drop.byghassannaffaa/) | - | 12 | 1 | 11 | WhatsApp (only an old coffee machine offer gave 81 246 266), map link, opening hours, delivery, payment, exchange policy, drink and cake prices are demo, the machine price is the $90 normal price in a November 2026 post, some photos are cut from video covers |
 | [losange-chocolate](./losange-chocolate/shop.json) | Losange Chocolate | [@losangechocolate](https://www.instagram.com/losangechocolate/) | 9613840316 | 12 | 0 | 12 | payment, exchange policy, delivery fee, all prices are demo: none published |

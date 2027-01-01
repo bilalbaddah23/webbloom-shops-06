@@ -1,0 +1,237 @@
+{
+  "name": "DROP by Ghassan Naffaa",
+  "name_ar": "دروب من غسان نفاع",
+  "sells": "Coffee, cold drinks and cakes",
+  "sells_ar": "قهوة ومشروبات باردة وقوالب حلوى",
+  "look": "bold",
+  "colors": {
+    "main": "#14365a",
+    "background": "#fbf7f0"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Coffee starts with a DROP",
+  "tagline_ar": "القهوة بتبلّش بنقطة",
+  "about": "DROP is a coffee house with a branch on Bliss Street in Beirut, two in Saida and one in Tyre, serving coffee, cold drinks and cakes.",
+  "about_ar": "دروب مقهى له فرع في شارع بلس في بيروت وفرعان في صيدا وفرع في صور، يقدّم القهوة والمشروبات الباردة والحلويات.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "drop.byghassannaffaa",
+  "phone": "+961 81 613 721",
+  "address": "Bliss Street, Beirut (also Saida and Tyre)",
+  "address_ar": "شارع بلس، بيروت (وأيضاً صيدا وصور)",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "creme-brulee-cold-brew",
+      "name": "Crème brûlée cold brew",
+      "name_ar": "كولد برو كريم بروليه",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Cold brew with cream and a crackling caramel top.",
+      "text_ar": "كولد برو مع كريمة وطبقة كراميل مقرمشة.",
+      "photos": [
+        "photos/creme-brulee-cold-brew-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/p/DeZTwi9CrbP/",
+      "posted": "2026-10-12"
+    },
+    {
+      "id": "latte",
+      "name": "Latte",
+      "name_ar": "لاتيه",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "Latte with leaf art in a DROP cup.",
+      "text_ar": "لاتيه مع رسمة ورقة بكوب دروب.",
+      "photos": [
+        "photos/latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/DckwlnaC8Rb/",
+      "posted": "2026-08-28"
+    },
+    {
+      "id": "red-velvet-cake",
+      "name": "Red velvet cake",
+      "name_ar": "كيك ريد فلفت",
+      "type": "Cakes and tarts",
+      "type_ar": "كيك وتارت",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "A slice with white cream layers and a strawberry.",
+      "text_ar": "قطعة بطبقات كريمة بيضاء وحبّة فريز.",
+      "photos": [
+        "photos/red-velvet-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/Dcxqpr1uT-n/",
+      "posted": "2026-09-02"
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced latte",
+      "name_ar": "آيس لاتيه",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "Espresso poured over milk and ice.",
+      "text_ar": "إسبريسو يُصبّ فوق الحليب والثلج.",
+      "photos": [
+        "photos/iced-latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/p/DZrnXnBui4S/",
+      "posted": "2026-06-17"
+    },
+    {
+      "id": "chocolate-chip-frappe",
+      "name": "Chocolate chip frappe",
+      "name_ar": "فرابيه بحبّات الشوكولا",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Frappe topped with cream and chocolate chips.",
+      "text_ar": "فرابيه مع كريمة وحبّات شوكولا.",
+      "photos": [
+        "photos/chocolate-chip-frappe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/DeghG9sOuNN/",
+      "posted": "2026-10-15"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado",
+      "name_ar": "كورتادو",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "A small glass of coffee with milk art.",
+      "text_ar": "فنجان زجاجي صغير مع رسمة حليب.",
+      "photos": [
+        "photos/cortado-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/p/Dds8IyFOacl/",
+      "posted": "2026-09-25"
+    },
+    {
+      "id": "iced-vanilla-latte",
+      "name": "Iced vanilla latte",
+      "name_ar": "آيس فانيلا لاتيه",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "Iced latte with vanilla.",
+      "text_ar": "آيس لاتيه بالفانيلا.",
+      "photos": [
+        "photos/iced-vanilla-latte-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/Dc2x989uaPg/",
+      "posted": "2026-09-04"
+    },
+    {
+      "id": "honey-cake",
+      "name": "Honey cake",
+      "name_ar": "كيك العسل",
+      "type": "Cakes and tarts",
+      "type_ar": "كيك وتارت",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "A layered honey cake slice on a plate.",
+      "text_ar": "قطعة كيك العسل بالطبقات على صحن.",
+      "photos": [
+        "photos/honey-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/DaC8yKkuUT0/",
+      "posted": "2026-06-26"
+    },
+    {
+      "id": "pour-over-coffee",
+      "name": "Pour over coffee",
+      "name_ar": "قهوة مقطّرة",
+      "type": "Hot coffee",
+      "type_ar": "قهوة ساخنة",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "Coffee poured slowly through a filter.",
+      "text_ar": "قهوة تُصبّ على مهل عبر الفلتر.",
+      "photos": [
+        "photos/pour-over-coffee-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/Dc-sU5IO102/",
+      "posted": "2026-09-07"
+    },
+    {
+      "id": "tahini-frappe",
+      "name": "Tahini frappe",
+      "name_ar": "فرابيه بالطحينة",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "A creamy frappe made with tahini.",
+      "text_ar": "فرابيه كريمي بالطحينة.",
+      "photos": [
+        "photos/tahini-frappe-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/p/DVy4liAgqyB/",
+      "posted": "2026-03-12"
+    },
+    {
+      "id": "berry-tart",
+      "name": "Berry tart",
+      "name_ar": "تارت التوت",
+      "type": "Cakes and tarts",
+      "type_ar": "كيك وتارت",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "A small tart topped with berries.",
+      "text_ar": "تارت صغيرة مزيّنة بالتوت.",
+      "photos": [
+        "photos/berry-tart-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/DaC8yKkuUT0/",
+      "posted": "2026-06-26"
+    },
+    {
+      "id": "turkish-coffee-machine",
+      "name": "Turkish coffee machine",
+      "name_ar": "ماكينة قهوة تركية",
+      "type": "Coffee machines",
+      "type_ar": "ماكينات قهوة",
+      "price": 90,
+      "price_is_demo": false,
+      "text": "DROP's own machine for Turkish coffee at home.",
+      "text_ar": "ماكينة دروب لتحضير القهوة التركية بالبيت.",
+      "photos": [
+        "photos/turkish-coffee-machine-1.jpg"
+      ],
+      "post": "https://www.instagram.com/drop.byghassannaffaa/reel/DewNX-dO0Y8/",
+      "posted": "2026-10-21"
+    }
+  ],
+  "research": {
+    "followers": 31098,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "No bio link; a search for the name and dropbyghassannaffaa.com showed only directory and social pages.",
+    "domain_idea": "dropbyghassannaffaa.com",
+    "personal_line": "Your crème brûlée cold brew with the crackling caramel top caught my eye.",
+    "missing": [
+      "WhatsApp (only an old coffee machine offer gave 81 246 266)",
+      "map link",
+      "opening hours",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "drink and cake prices are demo",
+      "the machine price is the $90 normal price in a November 2026 post",
+      "some photos are cut from video covers"
+    ]
+  }
+}
