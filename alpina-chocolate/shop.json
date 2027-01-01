@@ -1,0 +1,237 @@
+{
+  "name": "Alpina Chocolate",
+  "name_ar": "ألبينا شوكولا",
+  "sells": "Chocolate, gift boxes, trays and event favours",
+  "sells_ar": "شوكولا وعلب هدايا وصواني وتوزيعات للمناسبات",
+  "look": "clean",
+  "colors": {
+    "main": "#4a2416",
+    "background": "#fbf6f0"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Chocolatier since 1971",
+  "tagline_ar": "صانع شوكولا منذ ١٩٧١",
+  "about": "Alpina has been making chocolate since 1971, with shops in Hamra and Verdun, gift boxes, trays, event favours and delivery.",
+  "about_ar": "ألبينا تصنع الشوكولا منذ ١٩٧١، ولها محلان في الحمرا وفردان، مع علب هدايا وصواني وتوزيعات للمناسبات وخدمة التوصيل.",
+  "city": "Beirut",
+  "city_ar": "بيروت",
+  "instagram": "alpinachocolateleb",
+  "whatsapp": "96176188865",
+  "phone": "+961 76 188 865",
+  "map": "https://maps.app.goo.gl/Hd4HpidmmaX8wb4C9",
+  "address": "Abdulaziz Street, Hamra, Beirut (also Verdun)",
+  "address_ar": "شارع عبد العزيز، الحمرا، بيروت (وأيضاً فردان)",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متوفّر",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "chocolate-mendiants",
+      "name": "Chocolate mendiants",
+      "name_ar": "مندياي الشوكولا",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 14,
+      "price_is_demo": true,
+      "text": "Chocolate discs topped with dried fruit, nuts and petals.",
+      "text_ar": "أقراص شوكولا مع فواكه مجففة ومكسرات وبتلات ورد.",
+      "photos": [
+        "photos/chocolate-mendiants-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfnIN8vCXN1/",
+      "posted": "2026-11-11"
+    },
+    {
+      "id": "lazy-cake-bites",
+      "name": "Lazy cake bites",
+      "name_ar": "قطع ليزي كيك",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 10,
+      "price_is_demo": true,
+      "text": "Chocolate pieces with a crunchy biscuit middle.",
+      "text_ar": "قطع شوكولا بقلب بسكويت مقرمش.",
+      "photos": [
+        "photos/lazy-cake-bites-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfkEr0yFiZh/",
+      "posted": "2026-11-10"
+    },
+    {
+      "id": "golden-chocolate-tray",
+      "name": "Golden chocolate tray",
+      "name_ar": "صينية الشوكولا الذهبية",
+      "type": "Trays",
+      "type_ar": "صواني",
+      "price": 65,
+      "price_is_demo": true,
+      "text": "Gold and orange wrapped chocolates with flowers.",
+      "text_ar": "شوكولا مغلّفة بالذهبي والبرتقالي مع زهور.",
+      "photos": [
+        "photos/golden-chocolate-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfhBPDFIFJl/",
+      "posted": "2026-11-09"
+    },
+    {
+      "id": "sugar-free-sable",
+      "name": "Sugar-free sablé",
+      "name_ar": "سابليه بلا سكّر",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 9,
+      "price_is_demo": true,
+      "text": "Chocolate-covered sablé biscuits with no sugar.",
+      "text_ar": "بسكويت سابليه مغطّى بالشوكولا بلا سكّر.",
+      "photos": [
+        "photos/sugar-free-sable-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfRS5elkVdj/",
+      "posted": "2026-11-03"
+    },
+    {
+      "id": "chocolate-fruit-cups",
+      "name": "Chocolate fruit cups",
+      "name_ar": "كؤوس الشوكولا بالفواكه",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "Small chocolate cups filled with dried fruit and nuts.",
+      "text_ar": "كؤوس شوكولا صغيرة محشوة بالفواكه المجففة والمكسرات.",
+      "photos": [
+        "photos/chocolate-fruit-cups-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfCrM6lDHMt/",
+      "posted": "2026-10-28"
+    },
+    {
+      "id": "boat-chocolate-tray",
+      "name": "Boat chocolate tray",
+      "name_ar": "صينية القارب",
+      "type": "Trays",
+      "type_ar": "صواني",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A long glass tray filled with wrapped chocolates.",
+      "text_ar": "صينية زجاجية طويلة مليئة بالشوكولا المغلّفة.",
+      "photos": [
+        "photos/boat-chocolate-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DfZxW7wAQWx/",
+      "posted": "2026-11-06"
+    },
+    {
+      "id": "patterned-chocolate-box",
+      "name": "Patterned chocolate box",
+      "name_ar": "علبة شوكولا مزخرفة",
+      "type": "Gift boxes",
+      "type_ar": "علب هدايا",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "A colourful printed box to fill with chocolates.",
+      "text_ar": "علبة ملوّنة تُملأ بالشوكولا.",
+      "photos": [
+        "photos/patterned-chocolate-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/reel/DfeR0OsijJR/",
+      "posted": "2026-11-08"
+    },
+    {
+      "id": "themed-favour-box",
+      "name": "Themed favour box",
+      "name_ar": "علبة توزيعات بالثيم",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "Clear boxes of sweets with a custom tag.",
+      "text_ar": "علب شفافة من الحلوى مع بطاقة خاصة.",
+      "photos": [
+        "photos/themed-favour-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/De9coC4gGy5/",
+      "posted": "2026-10-26"
+    },
+    {
+      "id": "baby-boy-favour",
+      "name": "Baby boy favour",
+      "name_ar": "توزيعة مولود صبي",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "Blue wrapped chocolates with a small cloud.",
+      "text_ar": "شوكولا مغلّفة بالأزرق مع غيمة صغيرة.",
+      "photos": [
+        "photos/baby-boy-favour-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/reel/DeBeYqsgf4X/",
+      "posted": "2026-10-03"
+    },
+    {
+      "id": "chocolate-truffle-box",
+      "name": "Chocolate truffle box",
+      "name_ar": "علبة ترافل",
+      "type": "Gift boxes",
+      "type_ar": "علب هدايا",
+      "price": 16,
+      "price_is_demo": true,
+      "text": "Cocoa truffles in a gift box.",
+      "text_ar": "ترافل بالكاكاو بعلبة هدية.",
+      "photos": [
+        "photos/chocolate-truffle-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/Dhmo_6ahVb4/",
+      "posted": "2026-12-31"
+    },
+    {
+      "id": "snowflake-gift-box",
+      "name": "Snowflake gift box",
+      "name_ar": "علبة ندفة الثلج",
+      "type": "Gift boxes",
+      "type_ar": "علب هدايا",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A small red box of chocolates with a gold snowflake.",
+      "text_ar": "علبة حمراء صغيرة من الشوكولا مع ندفة ثلج ذهبية.",
+      "photos": [
+        "photos/snowflake-gift-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/reel/DgK6Pv_nfk7/",
+      "posted": "2026-11-25"
+    },
+    {
+      "id": "christmas-chocolate-tray",
+      "name": "Christmas chocolate tray",
+      "name_ar": "صينية الميلاد",
+      "type": "Trays",
+      "type_ar": "صواني",
+      "price": 80,
+      "price_is_demo": true,
+      "text": "Gold wrapped chocolates with little trees and baubles.",
+      "text_ar": "شوكولا مغلّفة بالذهبي مع أشجار صغيرة وكرات زينة.",
+      "photos": [
+        "photos/christmas-chocolate-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/alpinachocolateleb/p/DhM_78qQvCJ/",
+      "posted": "2026-12-21"
+    }
+  ],
+  "research": {
+    "followers": 9210,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links are a delivery app, WhatsApp and maps; no website of their own was seen (alpinachocolate.com is an unrelated page).",
+    "domain_idea": "alpinachocolatier.com",
+    "personal_line": "Your chocolate mendiants with dried fruit and rose petals look lovely.",
+    "missing": [
+      "opening hours",
+      "delivery area and fee",
+      "payment",
+      "exchange policy",
+      "all prices are demo: none published"
+    ]
+  }
+}
