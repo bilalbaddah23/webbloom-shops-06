@@ -1,0 +1,238 @@
+{
+  "name": "Wa2feTa2ellik",
+  "name_ar": "وقفة تقلّك",
+  "sells": "Women's clothes, boots and shoes",
+  "sells_ar": "ملابس نسائية وبوطات وأحذية",
+  "look": "clean",
+  "colors": {
+    "main": "#561669",
+    "background": "#fbf7fc"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Same place, same spirit, new look",
+  "tagline_ar": "نفس المكان ونفس الروح بحلّة جديدة",
+  "about": "Wa2feTa2ellik is a women's fashion showroom on the main road in Halba, Akkar, facing AUT university, with dresses, jackets, boots and shoes.",
+  "about_ar": "وقفة تقلّك صالة أزياء نسائية على الطريق العام في حلبا، عكار، مقابل جامعة AUT، فيها فساتين وجاكيتات وبوطات وأحذية.",
+  "city": "Halba",
+  "city_ar": "حلبا",
+  "instagram": "wa2feta2ellik",
+  "whatsapp": "96170114503",
+  "phone": "+961 70 114 503",
+  "address": "Halba main road, facing AUT university, Akkar",
+  "address_ar": "الطريق العام في حلبا، مقابل جامعة AUT، عكار",
+  "hours": "Winter: daily 10:00am to 5:30pm",
+  "hours_ar": "بالشتاء: يومياً من ١٠:٠٠ صباحاً حتى ٥:٣٠ مساءً",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "off-shoulder-dress",
+      "name": "Off-shoulder dress",
+      "name_ar": "فستان مكشوف الكتفين",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 42,
+      "price_is_demo": true,
+      "text": "A long black dress with a white off-shoulder top.",
+      "text_ar": "فستان أسود طويل بياقة بيضاء مكشوفة الكتفين.",
+      "photos": [
+        "photos/off-shoulder-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/Dg74PJRF5IN/",
+      "posted": "2026-12-14"
+    },
+    {
+      "id": "buckle-ankle-boots",
+      "name": "Buckle ankle boots",
+      "name_ar": "بوط قصير بإبزيم",
+      "type": "Boots",
+      "type_ar": "بوطات",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "Glossy burgundy boots with a block heel and gold buckle.",
+      "text_ar": "بوط خمري لمّاع بكعب عريض وإبزيم ذهبي.",
+      "photos": [
+        "photos/buckle-ankle-boots-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DhNXNTel9ZI/",
+      "posted": "2026-12-21"
+    },
+    {
+      "id": "teddy-jacket",
+      "name": "Teddy jacket",
+      "name_ar": "جاكيت فرو تيدي",
+      "type": "Jackets",
+      "type_ar": "جاكيتات",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A cream teddy jacket with black trim and a zip.",
+      "text_ar": "جاكيت تيدي كريمي مع خطوط سوداء وسحّاب.",
+      "photos": [
+        "photos/teddy-jacket-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/Dg9vNFNF1K9/",
+      "posted": "2026-12-15"
+    },
+    {
+      "id": "red-dress",
+      "name": "Red dress",
+      "name_ar": "فستان أحمر",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "A long red dress with full sleeves and a square neck.",
+      "text_ar": "فستان أحمر طويل بأكمام منفوخة وقبّة مربّعة.",
+      "photos": [
+        "photos/red-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/Dgj60W7lxZL/",
+      "posted": "2026-12-05"
+    },
+    {
+      "id": "knee-high-boots",
+      "name": "Knee-high boots",
+      "name_ar": "بوط طويل",
+      "type": "Boots",
+      "type_ar": "بوطات",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "Tall black boots with a block heel.",
+      "text_ar": "بوط أسود طويل بكعب عريض.",
+      "photos": [
+        "photos/knee-high-boots-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/Dg9vNFNF1K9/",
+      "posted": "2026-12-15"
+    },
+    {
+      "id": "lace-neck-dress",
+      "name": "Lace neck dress",
+      "name_ar": "فستان بقبّة دانتيل",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A long black dress with lace sleeves and neckline.",
+      "text_ar": "فستان أسود طويل بأكمام وقبّة دانتيل.",
+      "photos": [
+        "photos/lace-neck-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DhAeMJHl9lS/",
+      "posted": "2026-12-16"
+    },
+    {
+      "id": "teddy-slippers",
+      "name": "Teddy slippers",
+      "name_ar": "شحاطة تيدي",
+      "type": "Slippers",
+      "type_ar": "شحاطات",
+      "price": 20,
+      "price_is_demo": true,
+      "text": "Warm teddy slippers with a big gold buckle.",
+      "text_ar": "شحاطة تيدي دافية بإبزيم ذهبي كبير.",
+      "photos": [
+        "photos/teddy-slippers-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DgxqriblxnP/",
+      "posted": "2026-12-10"
+    },
+    {
+      "id": "white-heels",
+      "name": "White heels",
+      "name_ar": "كعب أبيض",
+      "type": "Heels",
+      "type_ar": "كعب عالي",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "Pointed white heels with a slim heel.",
+      "text_ar": "حذاء أبيض مدبّب بكعب رفيع.",
+      "photos": [
+        "photos/white-heels-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DghQmKmEZdN/",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "brown-dress",
+      "name": "Brown two-way dress",
+      "name_ar": "فستان بنّي بطريقتين",
+      "type": "Dresses",
+      "type_ar": "فساتين",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A long brown dress with a removable shoulder cover.",
+      "text_ar": "فستان بنّي طويل مع قطعة كتف تُنزع.",
+      "photos": [
+        "photos/brown-dress-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DguQ0Znl3Z1/",
+      "posted": "2026-12-09"
+    },
+    {
+      "id": "kitten-heel-boots",
+      "name": "Kitten heel boots",
+      "name_ar": "بوط بكعب صغير",
+      "type": "Boots",
+      "type_ar": "بوطات",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "Pointed black ankle boots with a small heel.",
+      "text_ar": "بوط أسود قصير مدبّب بكعب صغير.",
+      "photos": [
+        "photos/kitten-heel-boots-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DgkLANmF6-N/",
+      "posted": "2026-12-05"
+    },
+    {
+      "id": "black-heels",
+      "name": "Black heels",
+      "name_ar": "كعب أسود",
+      "type": "Heels",
+      "type_ar": "كعب عالي",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "Classic pointed black heels.",
+      "text_ar": "حذاء أسود كلاسيكي مدبّب بكعب عالي.",
+      "photos": [
+        "photos/black-heels-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DghQmKmEZdN/",
+      "posted": "2026-12-04"
+    },
+    {
+      "id": "brown-kitten-boots",
+      "name": "Brown ankle boots",
+      "name_ar": "بوط بنّي قصير",
+      "type": "Boots",
+      "type_ar": "بوطات",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "Dark brown pointed boots with a small heel.",
+      "text_ar": "بوط بنّي غامق مدبّب بكعب صغير.",
+      "photos": [
+        "photos/brown-kitten-boots-1.jpg"
+      ],
+      "post": "https://www.instagram.com/wa2feta2ellik/p/DgkLANmF6-N/",
+      "posted": "2026-12-05"
+    }
+  ],
+  "research": {
+    "followers": 13500,
+    "last_post": "2026-12-21",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links to a Linktree with social and WhatsApp links only; a search for the name and wa2feta2ellik.com showed no website.",
+    "domain_idea": "wa2feta2ellik.com",
+    "personal_line": "Your new showroom in Halba facing AUT looks great.",
+    "missing": [
+      "map link",
+      "delivery",
+      "payment",
+      "exchange policy",
+      "sizes",
+      "second WhatsApp number is 81 243 267",
+      "all prices are demo: none published"
+    ]
+  }
+}
