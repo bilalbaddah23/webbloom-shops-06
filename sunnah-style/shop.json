@@ -1,0 +1,206 @@
+{
+  "name": "Sunnah Style",
+  "name_ar": "سنة ستايل",
+  "sells": "Jilbabs, khimars, abayas and modest coats",
+  "sells_ar": "جلابيب وخمارات وعبايات ومعاطف محتشمة",
+  "look": "clean",
+  "colors": {
+    "main": "#0d3a33",
+    "background": "#fafaf7"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Modest clothes in Abu Samra",
+  "tagline_ar": "ملابس محتشمة في أبي سمراء",
+  "about": "A modest wear shop in Abu Samra, Tripoli, with jilbab sets, khimars, niqabs, abayas and winter coats. Ask by WhatsApp or direct message.",
+  "about_ar": "محل ملابس محتشمة في أبي سمراء بطرابلس: أطقم جلباب وخمارات ونقاب وعبايات ومعاطف شتوية. للسؤال عبر واتساب أو الرسائل.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "sunnah_style_22",
+  "whatsapp": "96176089416",
+  "phone": "+961 76 089 416",
+  "address": "Abu Samra, facing Al Bayan school",
+  "address_ar": "أبي سمراء، مقابل مدرسة البيان",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "brown-belted-coat",
+      "name": "Brown belted coat",
+      "name_ar": "معطف بني بحزام",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 40,
+      "price_is_demo": true,
+      "text": "A long coat with a belt and two rows of buttons.",
+      "text_ar": "معطف طويل بحزام وصفّين من الأزرار.",
+      "photos": [
+        "photos/brown-belted-coat-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/Dg1_gXDvoyZ/",
+      "posted": "2026-12-12"
+    },
+    {
+      "id": "purple-jilbab",
+      "name": "Purple jilbab set",
+      "name_ar": "طقم جلباب بنفسجي",
+      "type": "Jilbabs",
+      "type_ar": "جلابيب",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "A long khimar over a matching skirt in deep purple.",
+      "text_ar": "خمار طويل مع تنورة باللون البنفسجي الغامق.",
+      "photos": [
+        "photos/purple-jilbab-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/Dgzt0QpiWmX/",
+      "posted": "2026-12-11"
+    },
+    {
+      "id": "petrol-winter-coat",
+      "name": "Petrol winter coat",
+      "name_ar": "معطف شتوي بترولي",
+      "type": "Coats",
+      "type_ar": "معاطف",
+      "price": 45,
+      "price_is_demo": true,
+      "text": "Lined and water resistant, with a removable hood. Also in black.",
+      "text_ar": "مبطّن ومقاوم للمطر، بقبعة تنفك. ومتوفر بالأسود.",
+      "photos": [
+        "photos/petrol-winter-coat-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/p/DfsaXU1Cpe-/",
+      "posted": "2026-11-13"
+    },
+    {
+      "id": "sage-jilbab",
+      "name": "Grey green jilbab set",
+      "name_ar": "طقم جلباب رمادي مخضر",
+      "type": "Jilbabs",
+      "type_ar": "جلابيب",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "A full flowing set with gathered sleeves.",
+      "text_ar": "طقم واسع وانسيابي بأكمام مزمومة.",
+      "photos": [
+        "photos/sage-jilbab-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/Dbd_CzEKwzZ/",
+      "posted": "2026-07-31"
+    },
+    {
+      "id": "teal-niqab",
+      "name": "Teal khimar and niqab",
+      "name_ar": "خمار ونقاب بترولي",
+      "type": "Khimars and niqabs",
+      "type_ar": "خمارات ونقاب",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A teal khimar with a matching niqab.",
+      "text_ar": "خمار بترولي مع نقاب من اللون نفسه.",
+      "photos": [
+        "photos/teal-niqab-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbbSGj2PCM7/",
+      "posted": "2026-07-30"
+    },
+    {
+      "id": "grey-puff-abaya",
+      "name": "Grey abaya with puff sleeves",
+      "name_ar": "عباية رمادية بأكمام منفوشة",
+      "type": "Abayas",
+      "type_ar": "عبايات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "A soft grey abaya with wide tied sleeves.",
+      "text_ar": "عباية رمادية ناعمة بأكمام واسعة مربوطة.",
+      "photos": [
+        "photos/grey-puff-abaya-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbLDFkVquld/",
+      "posted": "2026-07-24"
+    },
+    {
+      "id": "blue-jilbab",
+      "name": "Blue jilbab set",
+      "name_ar": "طقم جلباب أزرق",
+      "type": "Jilbabs",
+      "type_ar": "جلابيب",
+      "price": 32,
+      "price_is_demo": true,
+      "text": "Bright blue with small flowers on the sleeves.",
+      "text_ar": "أزرق زاهٍ مع ورود صغيرة على الأكمام.",
+      "photos": [
+        "photos/blue-jilbab-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbD98ODquvv/",
+      "posted": "2026-07-21"
+    },
+    {
+      "id": "navy-burkini",
+      "name": "Long burkini",
+      "name_ar": "بوركيني طويل",
+      "type": "Swimwear",
+      "type_ar": "ملابس بحر",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A long zip top for the beach.",
+      "text_ar": "قطعة طويلة بسحّاب للبحر.",
+      "photos": [
+        "photos/navy-burkini-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbBU-rIKnMK/",
+      "posted": "2026-07-20"
+    },
+    {
+      "id": "plum-khimar",
+      "name": "Plum khimar and niqab",
+      "name_ar": "خمار ونقاب خمري",
+      "type": "Khimars and niqabs",
+      "type_ar": "خمارات ونقاب",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A deep plum khimar with a matching niqab.",
+      "text_ar": "خمار بلون خمري غامق مع نقاب.",
+      "photos": [
+        "photos/plum-khimar-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbBHtrlqyQd/",
+      "posted": "2026-07-20"
+    },
+    {
+      "id": "petrol-frill-abaya",
+      "name": "Petrol frill abaya",
+      "name_ar": "عباية بترولية بكشكش",
+      "type": "Abayas",
+      "type_ar": "عبايات",
+      "price": 28,
+      "price_is_demo": true,
+      "text": "Gathered across the chest with small frills.",
+      "text_ar": "مزمومة على الصدر مع كشكش صغير.",
+      "photos": [
+        "photos/petrol-frill-abaya-1.jpg"
+      ],
+      "post": "https://www.instagram.com/sunnah_style_22/reel/DbJdqV3PIdb/",
+      "posted": "2026-07-23"
+    }
+  ],
+  "research": {
+    "followers": 10321,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links only to a WhatsApp group; a web search found no website.",
+    "domain_idea": "sunnahstylelb.com",
+    "personal_line": "The flower wall in your shop makes the jilbab sets look lovely.",
+    "missing": [
+      "map link",
+      "opening hours",
+      "delivery",
+      "delivery fee",
+      "payment",
+      "exchange policy",
+      "sizes",
+      "all prices are demo: none published",
+      "the petrol frill abaya photo is smaller (720 wide)"
+    ]
+  }
+}
