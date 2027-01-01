@@ -1,0 +1,238 @@
+{
+  "name": "Losange Chocolate",
+  "name_ar": "لوزانج شوكولا",
+  "sells": "Bespoke chocolate and sweets for weddings and newborns",
+  "sells_ar": "شوكولا وحلويات حسب الطلب للأعراس والمواليد",
+  "look": "clean",
+  "colors": {
+    "main": "#5a4220",
+    "background": "#fdf9f3"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Crafted in Lebanon since 1997",
+  "tagline_ar": "صناعة لبنانية منذ ١٩٩٧",
+  "about": "Losange Chocolate is a chocolate atelier in Hazmieh making trays and favours for weddings, celebrations and newborns since 1997. Visits are by appointment.",
+  "about_ar": "لوزانج شوكولا مشغل شوكولا في الحازمية يحضّر الصواني والتوزيعات للأعراس والمناسبات والمواليد منذ ١٩٩٧. الزيارة بموعد مسبق.",
+  "city": "Hazmieh",
+  "city_ar": "الحازمية",
+  "instagram": "losangechocolate",
+  "whatsapp": "9613840316",
+  "phone": "+961 3 840 316",
+  "map": "https://maps.app.goo.gl/eWZUjFU9vRgLy6zS8",
+  "address": "Hazmieh, Baabda",
+  "address_ar": "الحازمية، بعبدا",
+  "hours": "By appointment only",
+  "hours_ar": "بموعد مسبق فقط",
+  "delivery": "Shipping to the Gulf and worldwide",
+  "delivery_ar": "شحن إلى الخليج وكل العالم",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "oriental-chocolate-tray",
+      "name": "Oriental chocolate tray",
+      "name_ar": "صينية شوكولا شرقية",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 120,
+      "price_is_demo": true,
+      "text": "Gold and off-white chocolates arranged on a carved tray.",
+      "text_ar": "شوكولا بالذهبي والأوف وايت مرتّبة على صينية منقوشة.",
+      "photos": [
+        "photos/oriental-chocolate-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/reel/DhlZe4Iod6x/",
+      "posted": "2026-12-30"
+    },
+    {
+      "id": "pearl-bow-chocolate",
+      "name": "Pearl bow chocolate",
+      "name_ar": "شوكولا بفيونكة ولؤلؤ",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 2.5,
+      "price_is_demo": true,
+      "text": "Wrapped in ivory and gold with a satin bow and pearls.",
+      "text_ar": "مغلّفة بالعاجي والذهبي مع فيونكة ساتان ولؤلؤ.",
+      "photos": [
+        "photos/pearl-bow-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/Dfz_I6DIVip/",
+      "posted": "2026-11-16"
+    },
+    {
+      "id": "mini-gold-cakes",
+      "name": "Mini gold cakes",
+      "name_ar": "ميني كيك مذهّب",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "Small cakes with roses and gold details.",
+      "text_ar": "قوالب صغيرة مع ورود وتفاصيل ذهبية.",
+      "photos": [
+        "photos/mini-gold-cakes-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfKtWJoCDSB/",
+      "posted": "2026-10-31"
+    },
+    {
+      "id": "pearl-ring-chocolate",
+      "name": "Pearl ring chocolate",
+      "name_ar": "شوكولا بحلقة لؤلؤ",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "A wrapped chocolate topped with a gold and pearl ring.",
+      "text_ar": "شوكولا مغلّفة تعلوها حلقة ذهبية مع لؤلؤ.",
+      "photos": [
+        "photos/pearl-ring-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfprYFqiHy_/",
+      "posted": "2026-11-12"
+    },
+    {
+      "id": "rose-keepsake-box",
+      "name": "Rose keepsake box",
+      "name_ar": "علبة تذكارية بوردة",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A gold keepsake box with a cream rose on the lid.",
+      "text_ar": "علبة تذكارية ذهبية مع وردة كريمية على الغطاء.",
+      "photos": [
+        "photos/rose-keepsake-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/Df72VbviC97/",
+      "posted": "2026-11-19"
+    },
+    {
+      "id": "pearl-tartlet",
+      "name": "Pearl tartlet",
+      "name_ar": "تارت صغيرة باللؤلؤ",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 2.5,
+      "price_is_demo": true,
+      "text": "Small tarts covered with white sugar pearls.",
+      "text_ar": "تارت صغيرة مغطاة بحبّات لؤلؤ سكرية بيضاء.",
+      "photos": [
+        "photos/pearl-tartlet-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfKtWJoCDSB/",
+      "posted": "2026-10-31"
+    },
+    {
+      "id": "baby-name-tray",
+      "name": "Baby name tray",
+      "name_ar": "صينية باسم المولود",
+      "type": "Chocolates",
+      "type_ar": "شوكولا",
+      "price": 95,
+      "price_is_demo": true,
+      "text": "A pink and white tray with the baby's name in gold.",
+      "text_ar": "صينية بالزهري والأبيض مع اسم المولود بالذهبي.",
+      "photos": [
+        "photos/baby-name-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/reel/Dhinl0dIaBG/",
+      "posted": "2026-12-29"
+    },
+    {
+      "id": "butterfly-cookie",
+      "name": "Butterfly cookie",
+      "name_ar": "كوكيز بالفراشة",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "A round iced cookie decorated with a butterfly.",
+      "text_ar": "كوكيز مدوّرة مزيّنة بفراشة.",
+      "photos": [
+        "photos/butterfly-cookie-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfKtWJoCDSB/",
+      "posted": "2026-10-31"
+    },
+    {
+      "id": "wedding-toast-glasses",
+      "name": "Wedding toast glasses",
+      "name_ar": "كؤوس العروسين",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 35,
+      "price_is_demo": true,
+      "text": "A pair of glasses decorated with butterflies.",
+      "text_ar": "كأسان مزيّنان بالفراشات.",
+      "photos": [
+        "photos/wedding-toast-glasses-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfK5KrlIcad/",
+      "posted": "2026-10-31"
+    },
+    {
+      "id": "printed-favour-box",
+      "name": "Printed favour box",
+      "name_ar": "علبة توزيعات مطبوعة",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "White boxes printed with the couple's names.",
+      "text_ar": "علب بيضاء مطبوعة بأسماء العروسين.",
+      "photos": [
+        "photos/printed-favour-box-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/Df72VbviC97/",
+      "posted": "2026-11-19"
+    },
+    {
+      "id": "royal-crown-favour",
+      "name": "Royal crown favour",
+      "name_ar": "توزيعة التاج الملكي",
+      "type": "Favours",
+      "type_ar": "توزيعات",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "A newborn favour with a crown and the baby's name.",
+      "text_ar": "توزيعة مولود مع تاج واسم الطفل.",
+      "photos": [
+        "photos/royal-crown-favour-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/reel/Df7PiXHovM_/",
+      "posted": "2026-11-21"
+    },
+    {
+      "id": "name-cookie",
+      "name": "Name cookie",
+      "name_ar": "كوكيز بالاسم",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "Round cookies with a gold name and patterns.",
+      "text_ar": "كوكيز مدوّرة مع اسم ذهبي ونقشات.",
+      "photos": [
+        "photos/name-cookie-1.jpg"
+      ],
+      "post": "https://www.instagram.com/losangechocolate/p/DfP99OjiDZE/",
+      "posted": "2026-11-02"
+    }
+  ],
+  "research": {
+    "followers": 33215,
+    "last_post": "2026-12-30",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links only to a map and WhatsApp; a search for the name and losangechocolate.com showed social pages only.",
+    "domain_idea": "losangechocolate.com",
+    "personal_line": "I liked your ivory and gold wedding tables, especially the chocolates with pearl bows.",
+    "missing": [
+      "payment",
+      "exchange policy",
+      "delivery fee",
+      "all prices are demo: none published"
+    ]
+  }
+}
