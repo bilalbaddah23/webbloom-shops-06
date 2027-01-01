@@ -1,0 +1,205 @@
+{
+  "name": "Sweets Iman Mawed",
+  "name_ar": "حلويات إيمان موعد",
+  "sells": "Home-made cakes, sweets and stuffed vine leaves",
+  "sells_ar": "كيك وحلويات وورق عنب صنع البيت",
+  "look": "soft",
+  "colors": {
+    "main": "#6e2c44",
+    "background": "#fdf8f7"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Baked with love",
+  "tagline_ar": "مخبوز بحب",
+  "about": "A home sweets kitchen in Nahr el-Bared making cakes, desserts and stuffed vine leaves, with orders on WhatsApp and delivery all over the North.",
+  "about_ar": "مطبخ حلويات بيتي في نهر البارد يحضّر الكيك والحلويات وورق العنب، مع الطلب عبر واتساب والتوصيل لكل الشمال.",
+  "city": "Nahr el-Bared",
+  "city_ar": "نهر البارد",
+  "instagram": "iman_sweets1",
+  "whatsapp": "96171383922",
+  "phone": "+961 71 383 922",
+  "delivery": "Delivery all over the North",
+  "delivery_ar": "التوصيل لكل الشمال",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "victoria-cake",
+      "name": "Victoria cake",
+      "name_ar": "فكتوريا كيك",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A birthday cake with pink and cream piping.",
+      "text_ar": "كيك عيد ميلاد بزخرفة زهرية وكريمية.",
+      "photos": [
+        "photos/victoria-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/DgPbSXyCIoH/",
+      "posted": "2026-11-27"
+    },
+    {
+      "id": "cloud-cake",
+      "name": "Cloud cake",
+      "name_ar": "كيك الغيمة",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Chocolate cake with a creamy centre and white topping.",
+      "text_ar": "كيك شوكولا بقلب كريمي وطبقة بيضاء.",
+      "photos": [
+        "photos/cloud-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/Dg4sT9HCL1G/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "oreo-drip-cake",
+      "name": "Oreo drip cake",
+      "name_ar": "كيك الأوريو",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Cream cake with chocolate, Oreo and strawberries.",
+      "text_ar": "كيك بالكريمة مع الشوكولا والأوريو والفريز.",
+      "photos": [
+        "photos/oreo-drip-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/reel/DhkxAd3qoBY/",
+      "posted": "2026-12-30"
+    },
+    {
+      "id": "filled-donuts",
+      "name": "Filled donuts",
+      "name_ar": "دونتس محشية",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "Donuts filled with chocolate, pistachio and strawberry.",
+      "text_ar": "دونتس محشية بالشوكولا والفستق والفريز.",
+      "photos": [
+        "photos/filled-donuts-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/reel/DhVkW3oKIcl/",
+      "posted": "2026-12-24"
+    },
+    {
+      "id": "dubai-chocolate",
+      "name": "Dubai chocolate",
+      "name_ar": "شوكولا دبي",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A chocolate bar filled with pistachio and kunafa.",
+      "text_ar": "لوح شوكولا محشو بالفستق والكنافة.",
+      "photos": [
+        "photos/dubai-chocolate-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/C-Sc-BMoYoe/",
+      "posted": "2024-08-05"
+    },
+    {
+      "id": "mini-strawberry-cake",
+      "name": "Mini strawberry cake",
+      "name_ar": "ميني كيك بالفريز",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 7,
+      "price_is_demo": true,
+      "text": "A small cake with caramel and fresh strawberries.",
+      "text_ar": "قالب صغير مع الكراميل والفريز الطازج.",
+      "photos": [
+        "photos/mini-strawberry-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/Dg5setTCG31/",
+      "posted": "2026-12-13"
+    },
+    {
+      "id": "drawing-birthday-cake",
+      "name": "Drawing birthday cake",
+      "name_ar": "كيك برسمة",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "A cake with a hand-drawn figure and your message.",
+      "text_ar": "كيك مع رسمة باليد وعبارتك.",
+      "photos": [
+        "photos/drawing-birthday-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/reel/DhZ-iS6qhMO/",
+      "posted": "2026-12-26"
+    },
+    {
+      "id": "vine-leaves-tray",
+      "name": "Vine leaves tray",
+      "name_ar": "صدر ورق عنب",
+      "type": "Food",
+      "type_ar": "مأكولات",
+      "price": 30,
+      "price_is_demo": true,
+      "text": "Stuffed vine leaves with carrots, cooked in oil.",
+      "text_ar": "ورق عنب محشي مع الجزر، مطبوخ بالزيت.",
+      "photos": [
+        "photos/vine-leaves-tray-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/DhKt9TpiMug/",
+      "posted": "2026-12-20"
+    },
+    {
+      "id": "vine-leaves-cup",
+      "name": "Vine leaves cup",
+      "name_ar": "كوب ورق عنب",
+      "type": "Food",
+      "type_ar": "مأكولات",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "A cup of vine leaves with pomegranate and lemon.",
+      "text_ar": "كوب ورق عنب مع الرمان والحامض.",
+      "photos": [
+        "photos/vine-leaves-cup-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/DhKt9TpiMug/",
+      "posted": "2026-12-20"
+    },
+    {
+      "id": "pistachio-cake",
+      "name": "Pistachio cake",
+      "name_ar": "كيك الفستق",
+      "type": "Cakes",
+      "type_ar": "كيك",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A cream cake with pistachio topping.",
+      "text_ar": "كيك بالكريمة مع طبقة فستق.",
+      "photos": [
+        "photos/pistachio-cake-1.jpg"
+      ],
+      "post": "https://www.instagram.com/iman_sweets1/p/DhndMQnCkK5/",
+      "posted": "2026-12-31"
+    }
+  ],
+  "research": {
+    "followers": 27410,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The bio links only to TikTok; no website was seen.",
+    "domain_idea": "sweetsiman.com",
+    "personal_line": "Your cloud cake with the chocolate middle looks delicious.",
+    "missing": [
+      "street address",
+      "map link",
+      "opening hours",
+      "delivery fee",
+      "payment",
+      "exchange policy",
+      "all prices are demo: none published",
+      "a 27 December post gives 71 383 299, the bio gives 71 383 922: please check"
+    ]
+  }
+}
